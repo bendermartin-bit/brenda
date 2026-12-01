@@ -23,7 +23,7 @@
   <!-- 1 · Brenda stellt sich vor -->
   <section class="scene" data-step="1" data-clip="wave">
     <h1 data-i18n="hi_h">Hallo, ich bin <span class="glow">Brenda.</span></h1>
-    <p class="lead" data-i18n="hi_p">Ich leite ein kleines Studio auf deinem Mac. Du sagst mir, was du erreichen willst, und meine Crew macht sich an die Arbeit.</p>
+    <p class="lead" data-i18n="hi_p">Ich leite ein kleines Studio auf deinem Computer. Du sagst mir, was du erreichen willst, und meine Crew macht sich an die Arbeit.</p>
     <button class="btn" data-go="3" data-i18n="hi_b">Ich bin dabei</button>
     <p class="small" data-i18n="hi_l"><a href="datenschutz.html">Was passiert mit meinen Daten?</a></p>
   </section>
@@ -45,11 +45,13 @@
     <p class="lead" data-i18n="dl_p">Dein Code passt. Jetzt kannst du mich laden.</p>
     <a id="dl" class="btn big" href="https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila.dmg" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-      <span data-i18n="dl_b">Für Mac laden</span>
+      <span id="dl-b">Für Mac laden</span>
     </a>
-    <p class="meta" data-i18n="dl_m">macOS 12 oder neuer · etwa 260 MB · <a id="intel" href="https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a></p>
+    <p class="meta" id="dl-m">macOS 12 oder neuer · etwa 260 MB · <a id="intel" href="https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a></p>
+    <p class="meta sys-note" id="dl-n" hidden></p>
+    <p class="meta sys-pick"><span id="dl-o">Anderes System?</span> <a href="#" data-sys="mac">Mac</a> · <a href="#" data-sys="windows">Windows</a> · <a href="#" data-sys="ubuntu">Ubuntu</a></p>
     <div class="card phone-note">
-      <p data-i18n="dl_phone"><b>Du bist gerade am Handy.</b> Ich wohne auf dem Mac. Öffne den Link aus deiner Mail einfach noch einmal dort.</p>
+      <p data-i18n="dl_phone"><b>Du bist gerade am Handy.</b> Ich wohne auf dem Computer: Mac, Windows oder Ubuntu. Öffne den Link aus deiner Mail einfach noch einmal dort.</p>
     </div>
   </section>
 
@@ -89,7 +91,7 @@
   };
   let step = 0;
   // Language: German or English, from the viewer's choice (kept on this device) or the browser; German is the default.
-  const EN = {"hi_h": "Hi, I’m <span class=\"glow\">Brenda.</span>", "hi_p": "I run a small studio on your Mac. You tell me what you want to achieve, and my crew gets to work.", "hi_b": "I’m in", "hi_l": "<a href=\"privacy.html\">What happens to my data?</a>", "cd_h": "Have a look in your <span class=\"glow\">inbox.</span>", "cd_p": "Your personal code comes with your invitation by mail. Tap the link there or paste the code here. No invitation yet, or nothing arrived? Check your spam folder too, or write to <a class=\"addr\" href=\"mailto:feedback@temvila.com\">feedback@temvila.com</a>.", "cd_b": "Continue", "dl_h": "Get the studio.", "dl_p": "Your code fits. Now you can download me.", "dl_b": "Download for Mac", "dl_m": "macOS 12 or later · about 260 MB · <a id=\"intel\" href=\"https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg\" download>Older Mac with an Intel chip?</a>", "dl_phone": "<b>You’re on your phone right now.</b> I live on the Mac. The link comes again by mail with your code, just open the link from your mail there.", "op_b": "Open Temvila", "op_c": "Not working? Copy the invitation", "end_h": "Great, see you in a moment <span class=\"glow\">on your computer.</span>", "fb_h": "<b>We’re looking forward to your feedback.</b>", "fb_p": "Brenda will ask you briefly how it’s going, three times: after your first result, after one week and after two weeks. And any time under Settings › Help &amp; contact. If nothing works at all: <a class=\"addr\" href=\"mailto:feedback@temvila.com\">feedback@temvila.com</a>", "again": "<button class=\"link\" data-go=\"4\">Download again</button>", "legal": "<a href=\"privacy.html\">Privacy</a><a href=\"terms.html\">Terms</a><a href=\"imprint.html\">Imprint</a>"};
+  const EN = {"hi_h": "Hi, I’m <span class=\"glow\">Brenda.</span>", "hi_p": "I run a small studio on your computer. You tell me what you want to achieve, and my crew gets to work.", "hi_b": "I’m in", "hi_l": "<a href=\"privacy.html\">What happens to my data?</a>", "cd_h": "Have a look in your <span class=\"glow\">inbox.</span>", "cd_p": "Your personal code comes with your invitation by mail. Tap the link there or paste the code here. No invitation yet, or nothing arrived? Check your spam folder too, or write to <a class=\"addr\" href=\"mailto:feedback@temvila.com\">feedback@temvila.com</a>.", "cd_b": "Continue", "dl_h": "Get the studio.", "dl_p": "Your code fits. Now you can download me.", "dl_phone": "<b>You’re on your phone right now.</b> I live on the computer: Mac, Windows or Ubuntu. The link comes again by mail with your code, just open the link from your mail there.", "op_b": "Open Temvila", "op_c": "Not working? Copy the invitation", "end_h": "Great, see you in a moment <span class=\"glow\">on your computer.</span>", "fb_h": "<b>We’re looking forward to your feedback.</b>", "fb_p": "Brenda will ask you briefly how it’s going, three times: after your first result, after one week and after two weeks. And any time under Settings › Help &amp; contact. If nothing works at all: <a class=\"addr\" href=\"mailto:feedback@temvila.com\">feedback@temvila.com</a>", "again": "<button class=\"link\" data-go=\"4\">Download again</button>", "legal": "<a href=\"privacy.html\">Privacy</a><a href=\"terms.html\">Terms</a><a href=\"imprint.html\">Imprint</a>"};
   const DE = {};
   document.querySelectorAll('[data-i18n]').forEach(el => { DE[el.dataset.i18n] = el.innerHTML; });
   const TXT = {
@@ -98,6 +100,33 @@
   };
   let lang = 'de';
   try { lang = localStorage.getItem('temvila-lang') || ((navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en'); } catch { lang = (navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en'; }
+  // One fitting button per system (Martin 27.11.2026): the page guesses the system, the small line below lets you pick another.
+  // The files carry fixed names on every release, like Temvila.dmg.
+  const REL = 'https://github.com/bendermartin-bit/brenda/releases/latest/download/';
+  const SYS = {
+    mac: { file: 'Temvila.dmg',
+      de: { b: 'Für Mac laden', m: 'macOS 12 oder neuer · etwa 260 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a>', n: '' },
+      en: { b: 'Download for Mac', m: 'macOS 12 or later · about 260 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Older Mac with an Intel chip?</a>', n: '' } },
+    windows: { file: 'Temvila-Windows.exe',
+      de: { b: 'Für Windows laden', m: 'Windows 10 oder 11 (64 Bit) · etwa __WIN__ MB', n: 'Windows kennt Temvila noch nicht und fragt beim Öffnen nach. Tipp dann auf „Weitere Informationen“ und auf „Trotzdem ausführen“.' },
+      en: { b: 'Download for Windows', m: 'Windows 10 or 11 (64-bit) · about __WIN__ MB', n: 'Windows doesn’t know Temvila yet and asks when you open it. Choose “More info”, then “Run anyway”.' } },
+    ubuntu: { file: 'Temvila-Ubuntu.deb',
+      de: { b: 'Für Ubuntu laden', m: 'Ubuntu 22.04 oder neuer (64 Bit, Intel oder AMD) · etwa __DEB__ MB', n: 'Öffne die Datei nach dem Laden mit einem Doppelklick und tipp auf „Installieren“.' },
+      en: { b: 'Download for Ubuntu', m: 'Ubuntu 22.04 or later (64-bit, Intel or AMD) · about __DEB__ MB', n: 'Open the file with a double click after the download and choose “Install”.' } },
+  };
+  const ua = navigator.userAgent || '';
+  let sys = /Windows/i.test(ua) ? 'windows' : /Linux|X11/i.test(ua) && !/Android/i.test(ua) ? 'ubuntu' : 'mac';
+  let intelMac = false;
+  function applySys(x) {
+    sys = SYS[x] ? x : 'mac';
+    const t = SYS[sys][lang];
+    $('#dl').href = REL + (sys === 'mac' && intelMac ? 'Temvila-Intel.dmg' : SYS[sys].file);
+    $('#dl-b').textContent = t.b; $('#dl-m').innerHTML = t.m;
+    $('#dl-n').textContent = t.n; $('#dl-n').hidden = !t.n;
+    $('#dl-o').textContent = lang === 'en' ? 'Another system?' : 'Anderes System?';
+    document.querySelectorAll('[data-sys]').forEach(a => a.setAttribute('aria-current', String(a.dataset.sys === sys)));
+  }
+  document.querySelectorAll('[data-sys]').forEach(a => a.addEventListener('click', (e) => { e.preventDefault(); applySys(a.dataset.sys); }));
   function applyLang(l) {
     lang = l === 'en' ? 'en' : 'de';
     try { localStorage.setItem('temvila-lang', lang); } catch {}
@@ -110,6 +139,7 @@
     const who = (store.get() || {}).name;
     $('#hi').textContent = who ? TXT[lang].hello(who) : TXT[lang].hi;
     if ((store.get() || {}).invite) document.querySelector('[data-i18n="dl_p"]').textContent = TXT[lang].dlInvite;
+    applySys(sys);
     bindGo();
   }
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
@@ -233,7 +263,7 @@
   document.querySelector('.scene[data-step="4"] .meta').addEventListener('click', (e) => { if (e.target.closest('#intel')) setTimeout(() => show(6, true), 120); });
   // Chrome and Edge say which chip the Mac has: an Intel Mac gets its own app on the big button
   navigator.userAgentData?.getHighEntropyValues?.(['architecture']).then((v) => {
-    if (v.architecture === 'x86') $('#dl').href = 'https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg';
+    if (v.architecture === 'x86' && /Macintosh/.test(ua)) { intelMac = true; applySys(sys); }
   }).catch(() => {});
 
   if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) && !/Macintosh/.test(navigator.userAgent)) document.body.classList.add('phone');

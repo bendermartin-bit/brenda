@@ -152,3 +152,9 @@ body.phone [data-step="3"] .lead { display: none; }
 .scene[data-step="6"] [data-invite] { margin: 4px 0 30px; }
 .scene[data-step="6"] .feedback { margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .brenda.joy img, .brenda.leave img, .brenda.leave .floor { animation: none; } }
+
+/* one button per system: the note for this system and the small line to pick another */
+.sys-note { margin-top: 10px; max-width: 30em; margin-left: auto; margin-right: auto; color: var(--soft); }
+.sys-pick { margin-top: 14px; }
+.sys-pick a[aria-current="true"] { color: var(--faint); text-decoration: none; pointer-events: none; }
+body.phone .sys-note, body.phone .sys-pick, body.phone #dl-m { display: none; }
