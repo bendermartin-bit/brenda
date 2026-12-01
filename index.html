@@ -47,7 +47,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
       <span id="dl-b">Für Mac laden</span>
     </a>
-    <p class="meta" id="dl-m">macOS 12 oder neuer · etwa 260 MB · <a id="intel" href="https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a></p>
+    <p class="meta" id="dl-m">macOS 12 oder neuer · etwa 350 MB · <a id="intel" href="https://github.com/bendermartin-bit/brenda/releases/latest/download/Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a></p>
     <p class="meta sys-note" id="dl-n" hidden></p>
     <p class="meta sys-pick"><span id="dl-o">Anderes System?</span> <a href="#" data-sys="mac">Mac</a> · <a href="#" data-sys="windows">Windows</a> · <a href="#" data-sys="ubuntu">Ubuntu</a></p>
     <div class="card phone-note">
@@ -105,14 +105,14 @@
   const REL = 'https://github.com/bendermartin-bit/brenda/releases/latest/download/';
   const SYS = {
     mac: { file: 'Temvila.dmg',
-      de: { b: 'Für Mac laden', m: 'macOS 12 oder neuer · etwa 260 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a>', n: '' },
-      en: { b: 'Download for Mac', m: 'macOS 12 or later · about 260 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Older Mac with an Intel chip?</a>', n: '' } },
+      de: { b: 'Für Mac laden', m: 'macOS 12 oder neuer · etwa 350 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Älterer Mac mit Intel-Chip?</a>', n: '' },
+      en: { b: 'Download for Mac', m: 'macOS 12 or later · about 350 MB · <a id="intel" href="' + REL + 'Temvila-Intel.dmg" download>Older Mac with an Intel chip?</a>', n: '' } },
     windows: { file: 'Temvila-Windows.exe',
-      de: { b: 'Für Windows laden', m: 'Windows 10 oder 11 (64 Bit) · etwa __WIN__ MB', n: 'Windows kennt Temvila noch nicht und fragt beim Öffnen nach. Tipp dann auf „Weitere Informationen“ und auf „Trotzdem ausführen“.' },
-      en: { b: 'Download for Windows', m: 'Windows 10 or 11 (64-bit) · about __WIN__ MB', n: 'Windows doesn’t know Temvila yet and asks when you open it. Choose “More info”, then “Run anyway”.' } },
+      de: { b: 'Für Windows laden', m: 'Windows 10 oder 11 (64 Bit) · etwa 240 MB', n: 'Windows kennt Temvila noch nicht und fragt beim Öffnen nach. Tipp dann auf „Weitere Informationen“ und auf „Trotzdem ausführen“.' },
+      en: { b: 'Download for Windows', m: 'Windows 10 or 11 (64-bit) · about 240 MB', n: 'Windows doesn’t know Temvila yet and asks when you open it. Choose “More info”, then “Run anyway”.' } },
     ubuntu: { file: 'Temvila-Ubuntu.deb',
-      de: { b: 'Für Ubuntu laden', m: 'Ubuntu 22.04 oder neuer (64 Bit, Intel oder AMD) · etwa __DEB__ MB', n: 'Öffne die Datei nach dem Laden mit einem Doppelklick und tipp auf „Installieren“.' },
-      en: { b: 'Download for Ubuntu', m: 'Ubuntu 22.04 or later (64-bit, Intel or AMD) · about __DEB__ MB', n: 'Open the file with a double click after the download and choose “Install”.' } },
+      de: { b: 'Für Ubuntu laden', m: 'Ubuntu 22.04 oder neuer (64 Bit, Intel oder AMD) · etwa 225 MB', n: 'Öffne die Datei nach dem Laden mit einem Doppelklick und tipp auf „Installieren“.' },
+      en: { b: 'Download for Ubuntu', m: 'Ubuntu 22.04 or later (64-bit, Intel or AMD) · about 225 MB', n: 'Open the file with a double click after the download and choose “Install”.' } },
   };
   const ua = navigator.userAgent || '';
   let sys = /Windows/i.test(ua) ? 'windows' : /Linux|X11/i.test(ua) && !/Android/i.test(ua) ? 'ubuntu' : 'mac';
